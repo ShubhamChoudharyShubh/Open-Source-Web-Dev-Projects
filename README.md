@@ -31,6 +31,7 @@ This repository is a curated list of open-source projects for students looking t
     - [CSS Projects](https://github.com/topics/css-projects): Improve documentation and add small CSS features to this responsive website template.
     - [HTML/CSS Project](https://github.com/topics/html-css-project): Add interactive elements and animations to this static landing page.
     - [ReactJS Projects](https://github.com/topics/reactjs): Contribute to various React projects with different levels of complexity.
+    - [Prism](https://github.com/ThamaraiselvanS2005/prism): Test a translated checkout with a screen reader or add a sample language file to catch missing payment amounts.
 
 * **Intermediate:**
     - [Flutter Open Source](https://github.com/topics/flutter-open-source): Fix bugs and contribute to UI improvements for this open-source mobile app.
